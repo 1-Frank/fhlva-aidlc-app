@@ -62,7 +62,8 @@ spec:
         enabled: true
         tag: v4
         replicas: 1
-        env: {}
+        env:
+          FEATURE_LIVE_TREND: "true"
     frontend:
       image:
         tag: latest
